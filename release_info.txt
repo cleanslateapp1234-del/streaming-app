@@ -1,51 +1,51 @@
 --- Channels Free (release) ---
 app label     : Channels Free
-package       : com.altyza.lokunoqu
-applicationId : com.altyza.lokunoqu
-theme         : Theme.Golqu
+package       : com.kaaxax.mikaiove
+applicationId : com.kaaxax.mikaiove
+theme         : Theme.Axdra
 rootProject   : Channels
 version       : 3.5.4 (354)
-signing       : alias vorluvuumtyro (passwords withheld)
-buildConfig   : DB_NAME=ronode.db PREFS_NAME=kuaxio_prefs LOG_TAG=Beisty
-clarity id    : draxoaxkelku
-obf dictionary: tools/obf-xoxokel.txt
-palette       : accent=262 deg bg=265 deg
+signing       : alias mirmiioqumirku (passwords withheld)
+buildConfig   : DB_NAME=islo.db PREFS_NAME=deto_prefs LOG_TAG=Ranesna
+clarity id    : golraraveum
+obf dictionary: tools/obf-xirade.txt
+palette       : accent=38 deg bg=222 deg
 class renames :
-    ChannelsApp -> Tyxoloal
-    ChannelsInitActivity -> Arnes
-    ChannelsSyncActivity -> Draqumoku
-    ChannelsMovieActivity -> Axkello
-    ChannelsSeriesActivity -> Rozapan
-    ChannelsPlaybackActivity -> Iotoluka
-    ChannelsMainActivity -> Neskumi
-    ChannelsBrowserActivity -> Nesiokel
-    ChannelsProActivity -> Tyvorvormo
-    ChannelsUpgradeActivity -> Miren
-    ChannelsMediaService -> Zamiax
-    ChannelsBootReceiver -> Loloisxo
+    ChannelsApp -> Derana
+    ChannelsInitActivity -> Sytormo
+    ChannelsSyncActivity -> Ispanka
+    ChannelsMovieActivity -> Mokelar
+    ChannelsSeriesActivity -> Romora
+    ChannelsPlaybackActivity -> Monoxohex
+    ChannelsMainActivity -> Qutor
+    ChannelsBrowserActivity -> Roaxlona
+    ChannelsProActivity -> Zaioaxka
+    ChannelsUpgradeActivity -> Golluvorno
+    ChannelsMediaService -> Almirvu
+    ChannelsBootReceiver -> Xoumkel
 
 --- Channels Pro (release) ---
 app label     : Channels Pro
-package       : com.torde.toaral
-applicationId : com.torde.toaral
-theme         : Theme.Torio
+package       : com.vutymo.dralube
+applicationId : com.vutymo.dralube
+theme         : Theme.Aliomoum
 rootProject   : Channels
 version       : 3.5.4 (354)
-signing       : alias natoxosymora (passwords withheld)
-buildConfig   : DB_NAME=vekel.db PREFS_NAME=xotor_prefs LOG_TAG=Panlunaio
-clarity id    : arlutotomir
-obf dictionary: tools/obf-kuno.txt
-palette       : accent=172 deg bg=252 deg
+signing       : alias bemovorneskelra (passwords withheld)
+buildConfig   : DB_NAME=nasyku.db PREFS_NAME=golluum_prefs LOG_TAG=Panbexien
+clarity id    : bexixoxoiszais
+obf dictionary: tools/obf-roto.txt
+palette       : accent=285 deg bg=265 deg
 class renames :
-    ChannelsApp -> Toramity
-    ChannelsInitActivity -> Isxigolen
-    ChannelsSyncActivity -> Umdraalar
-    ChannelsMovieActivity -> Typanro
-    ChannelsSeriesActivity -> Xokaro
-    ChannelsPlaybackActivity -> Lumitor
-    ChannelsMainActivity -> Noalkuka
-    ChannelsBrowserActivity -> Golvura
-    ChannelsProActivity -> Golvor
-    ChannelsUpgradeActivity -> Kelumnes
-    ChannelsMediaService -> Vorzakel
-    ChannelsBootReceiver -> Venobeio
+    ChannelsApp -> Tornadra
+    ChannelsInitActivity -> Kakel
+    ChannelsSyncActivity -> Motyroka
+    ChannelsMovieActivity -> Zanavorra
+    ChannelsSeriesActivity -> Axbexo
+    ChannelsPlaybackActivity -> Vorro
+    ChannelsMainActivity -> Bevugolka
+    ChannelsBrowserActivity -> Noximirax
+    ChannelsProActivity -> Pantor
+    ChannelsUpgradeActivity -> Enhex
+    ChannelsMediaService -> Roenno
+    ChannelsBootReceiver -> Axarum
